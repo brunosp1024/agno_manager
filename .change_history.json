@@ -1,0 +1,32 @@
+[
+  {
+    "added_content": "Teste - 2",
+    "file": "welcome.txt",
+    "time": "2026-02-24T16:36:10.759858"
+  },
+  {
+    "added_content": "Teste - 03",
+    "file": "welcome.txt",
+    "time": "2026-02-24T16:39:02.581968"
+  },
+  {
+    "added_content": "Teste - 04",
+    "file": "welcome.txt",
+    "time": "2026-02-24T16:48:14.357754-03:00"
+  },
+  {
+    "added_content": "Teste - 05",
+    "file": "welcome.txt",
+    "time": "2026-02-24T17:38:43.885205-03:00"
+  },
+  {
+    "added_content": "",
+    "file": "welcome.txt",
+    "time": "2026-02-24T17:40:51.762999-03:00"
+  },
+  {
+    "added_content": "",
+    "file": "welcome.txt",
+    "time": "2026-02-24T17:41:34.192962-03:00"
+  }
+]
